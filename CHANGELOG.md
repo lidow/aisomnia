@@ -5,20 +5,20 @@
 
 ### Bug fixes
 
-* **ci:** push a fresh release commit with the deploy key so CI always runs ([#18](https://github.com/lidow/aisomnia/issues/18)) ([38bc4ea](https://github.com/lidow/aisomnia/commit/38bc4eaf281cd88c8ab03374612a96e045590d39))
-* ignore pmset settings the Mac does not offer ([#17](https://github.com/lidow/aisomnia/issues/17)) ([ff18ec5](https://github.com/lidow/aisomnia/commit/ff18ec596768bf4523817fc84719ce5d893a487f))
+* **ci:** push a fresh release commit with the deploy key so CI always runs ([#18](https://github.com/lidow/aisomnia/issues/18)) ([cb84b51](https://github.com/lidow/aisomnia/commit/cb84b51bf615f48460a2239d3c8b340ac0d220dc))
+* ignore pmset settings the Mac does not offer ([#17](https://github.com/lidow/aisomnia/issues/17)) ([ed53ebb](https://github.com/lidow/aisomnia/commit/ed53ebba2114b607e4181f51a399e565e1c014fa))
 
 
 ### Documentation
 
-* explain Homebrew tap trust for lidow/tap ([#15](https://github.com/lidow/aisomnia/issues/15)) ([8835380](https://github.com/lidow/aisomnia/commit/88353808eb4265580da8a378c5c1b76f1ce95cd2))
+* explain Homebrew tap trust for lidow/tap ([#15](https://github.com/lidow/aisomnia/issues/15)) ([54ee20b](https://github.com/lidow/aisomnia/commit/54ee20ba23503a2dbea900aa51da28f534161c27))
 
 ## [0.1.1](https://github.com/lidow/aisomnia/compare/v0.1.0...v0.1.1) (2026-11-27)
 
 
 ### Bug fixes
 
-* read the profile path from AISOMNIA_PROFILE ([#9](https://github.com/lidow/aisomnia/issues/9)) ([9fa7d2c](https://github.com/lidow/aisomnia/commit/9fa7d2cf4d373d386b2ac6b706072445137cbe23))
+* read the profile path from AISOMNIA_PROFILE ([#9](https://github.com/lidow/aisomnia/issues/9)) ([70d78cc](https://github.com/lidow/aisomnia/commit/70d78cc182cb207302ed975241cce0c496a6d3de))
 
 ## 0.1.0 (2026-11-27)
 
